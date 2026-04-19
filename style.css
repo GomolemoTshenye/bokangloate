@@ -1,0 +1,173 @@
+/* General Page Styling - White & Black Theme */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #ffffff; /* Clean white background */
+    color: #111111; /* Deep black text for readability */
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+header {
+    background: linear-gradient(135deg, #ffffff, #f0f0f0);
+    color: #000000; /* Black text */
+    padding: 40px 20px;
+    border-bottom: 3px solid #000000; /* Black trim */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+    letter-spacing: 2px;
+}
+
+header p {
+    font-size: 1.2rem;
+    margin-top: 10px;
+    color: #444444;
+}
+
+/* Grid Container */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    padding: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Individual Gift Card */
+.gift-card {
+    background-color: #f8f8f8; /* Light off-white card */
+    border: 1px solid #000000; /* Black border */
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.gift-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15); /* Black glow on hover */
+}
+
+.gift-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.gift-title {
+    font-size: 1.5rem;
+    color: #000000; /* Black title */
+    margin: 10px 0;
+}
+
+.gift-desc {
+    font-size: 1rem;
+    color: #555555;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+.gift-price {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #111111; 
+    margin-bottom: 20px;
+}
+
+/* Buttons */
+.buy-btn {
+    background-color: #000000; /* Black button */
+    color: #ffffff; /* White text */
+    border: none;
+    padding: 12px 20px;
+    border-radius: 25px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 10px;
+}
+
+.buy-btn:hover {
+    background-color: #222222; /* Slightly lighter black */
+}
+
+/* --- RESERVATION STYLES --- */
+.reservation-form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 15px;
+    background: #f0f0f0;
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px dashed #000000;
+}
+
+.reservation-form input {
+    padding: 10px;
+    border: 1px solid #999999;
+    background-color: #ffffff;
+    color: #111111;
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: 0.9rem;
+}
+
+.reservation-form input::placeholder {
+    color: #777777;
+}
+
+.reserve-btn {
+    background-color: transparent;
+    color: #000000;
+    border: 2px solid #000000;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.reserve-btn:hover {
+    background-color: #000000;
+    color: #ffffff;
+}
+
+/* Styles for when the item is already reserved */
+.gift-card.reserved {
+    background-color: #eeeeee;
+    border-color: #999999;
+    opacity: 0.9;
+}
+
+.reserved-badge {
+    background-color: #000000;
+    color: #ffffff;
+    padding: 15px;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    margin-top: auto;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+footer {
+    padding: 20px;
+    background-color: #000000;
+    color: #ffffff;
+    border-top: 1px solid #333333;
+    margin-top: 40px;
+}
